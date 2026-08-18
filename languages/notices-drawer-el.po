@@ -1,0 +1,174 @@
+# Copyright (C) 2026 George Vasiliades
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Notices Drawer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Poseidonas/notices-drawer/issues\n"
+"Last-Translator: George Vasiliades\n"
+"Language-Team: George Vasiliades\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-18T13:42:29+00:00\n"
+"PO-Revision-Date: 2026-08-18 18:00+0300\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: notices-drawer\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+
+#. Plugin Name of the plugin
+#: notices-drawer.php
+#: includes/class-settings.php:18
+msgid "Notices Drawer"
+msgstr "Notices Drawer"
+
+#. Plugin URI of the plugin
+#: notices-drawer.php
+msgid "https://github.com/Poseidonas/notices-drawer"
+msgstr "https://github.com/Poseidonas/notices-drawer"
+
+#. Description of the plugin
+#: notices-drawer.php
+msgid "Collects admin notices into one collapsible drawer and names the plugin each notice came from. Error notices and WordPress notices stay in place. No JavaScript."
+msgstr "Συγκεντρώνει τα notices της διαχείρισης σε ένα πτυσσόμενο συρτάρι και δηλώνει από ποιο πρόσθετο προήλθε το καθένα. Τα notices σφάλματος και τα notices του WordPress παραμένουν στη θέση τους. Χωρίς JavaScript."
+
+#. Author of the plugin
+#: notices-drawer.php
+msgid "George Vasiliades"
+msgstr "George Vasiliades"
+
+#. Author URI of the plugin
+#: notices-drawer.php
+msgid "https://github.com/Poseidonas"
+msgstr "https://github.com/Poseidonas"
+
+#. translators: 1: number of notices, 2: comma separated list of plugin names.
+#: includes/class-collector.php:134
+#, php-format
+msgid "%1$d notice from %2$s"
+msgid_plural "%1$d notices from %2$s"
+msgstr[0] "%1$d notice από %2$s"
+msgstr[1] "%1$d notices από %2$s"
+
+#: includes/class-settings.php:19
+msgid "Notices"
+msgstr "Notices"
+
+#: includes/class-settings.php:28
+msgid "Settings"
+msgstr "Ρυθμίσεις"
+
+#: includes/class-settings.php:101
+msgid "No source has printed a notice yet. Browse the dashboard once and come back."
+msgstr "Καμία πηγή δεν έχει τυπώσει notice ακόμα. Περιηγηθείτε μία φορά στη διαχείριση και επιστρέψτε."
+
+#: includes/class-settings.php:125
+msgid "Admin notices are gathered into one collapsible drawer at the top of every screen, with the name of the plugin that printed each of them. Nothing changes until collecting is switched on."
+msgstr "Τα notices της διαχείρισης συγκεντρώνονται σε ένα πτυσσόμενο συρτάρι στην κορυφή κάθε οθόνης, με το όνομα του πρόσθετου που τύπωσε το καθένα. Τίποτα δεν αλλάζει μέχρι να ενεργοποιηθεί η συλλογή."
+
+#: includes/class-settings.php:137
+#, php-format
+msgid "Version %s"
+msgstr "Έκδοση %s"
+
+#: includes/class-settings.php:140
+#, php-format
+msgid "Registered site: %s"
+msgstr "Καταχωρημένο site: %s"
+
+#: includes/class-settings.php:141
+msgid "This plugin reports its installation URL to the author for support and update purposes."
+msgstr "Αυτό το πρόσθετο αναφέρει το URL της εγκατάστασής του στον δημιουργό για λόγους υποστήριξης και ενημερώσεων."
+
+#: includes/class-settings.php:143
+#, php-format
+msgid "Installed on: %s"
+msgstr "Εγκατεστημένο στο: %s"
+
+#: includes/class-settings.php:146
+msgid "Documentation"
+msgstr "Τεκμηρίωση"
+
+#: includes/class-settings.php:153
+msgid "Collecting"
+msgstr "Συλλογή"
+
+#: includes/class-settings.php:154
+msgid "Always visible"
+msgstr "Πάντα ορατά"
+
+#: includes/class-settings.php:155
+msgid "Never shown"
+msgstr "Ποτέ ορατά"
+
+#: includes/class-settings.php:156
+msgid "Drawer"
+msgstr "Συρτάρι"
+
+#: includes/class-settings.php:165
+msgid "Collect notices into a drawer"
+msgstr "Συλλογή notices σε συρτάρι"
+
+#: includes/class-settings.php:166
+msgid "While this is off the plugin changes nothing at all, and notices appear exactly as WordPress prints them."
+msgstr "Όσο αυτό είναι ανενεργό, το πρόσθετο δεν αλλάζει απολύτως τίποτα και τα notices εμφανίζονται ακριβώς όπως τα τυπώνει το WordPress."
+
+#: includes/class-settings.php:171
+msgid "Keep error notices in place"
+msgstr "Τα notices σφάλματος παραμένουν στη θέση τους"
+
+#: includes/class-settings.php:172
+msgid "Notices marked as errors stay at the top of the screen instead of going into the drawer."
+msgstr "Τα notices που είναι σημασμένα ως σφάλματα μένουν στην κορυφή της οθόνης αντί να πηγαίνουν στο συρτάρι."
+
+#: includes/class-settings.php:177
+msgid "Keep notices from WordPress in place"
+msgstr "Τα notices του WordPress παραμένουν στη θέση τους"
+
+#: includes/class-settings.php:178
+msgid "Update reminders, Site Health and anything else printed by WordPress itself stay at the top of the screen."
+msgstr "Οι υπενθυμίσεις ενημερώσεων, το Site Health και ό,τι άλλο τυπώνει το ίδιο το WordPress μένουν στην κορυφή της οθόνης."
+
+#: includes/class-settings.php:183
+msgid "Sources to keep in place"
+msgstr "Πηγές που παραμένουν στη θέση τους"
+
+#: includes/class-settings.php:184
+msgid "The list fills up with every plugin, theme or must-use plugin that has printed a notice on this site."
+msgstr "Η λίστα γεμίζει με κάθε πρόσθετο, θέμα ή must-use πρόσθετο που έχει τυπώσει notice σε αυτό το site."
+
+#: includes/class-settings.php:189
+msgid "Sources to hide completely"
+msgstr "Πηγές που αποκρύπτονται πλήρως"
+
+#: includes/class-settings.php:190
+msgid "Notices from these sources are removed and do not appear in the drawer either. This hides every notice they print, including ones that matter, so use it only for sources you are sure about."
+msgstr "Τα notices αυτών των πηγών αφαιρούνται και δεν εμφανίζονται ούτε στο συρτάρι. Αυτό αποκρύπτει κάθε notice που τυπώνουν, ακόμα και όσα έχουν σημασία, οπότε χρησιμοποιήστε το μόνο για πηγές για τις οποίες είστε σίγουροι."
+
+#: includes/class-settings.php:195
+msgid "Name the source of each notice"
+msgstr "Αναφορά της πηγής κάθε notice"
+
+#: includes/class-settings.php:196
+msgid "Prints the plugin or theme name above each notice inside the drawer."
+msgstr "Τυπώνει το όνομα του πρόσθετου ή του θέματος πάνω από κάθε notice μέσα στο συρτάρι."
+
+#: includes/class-settings.php:201
+msgid "Open the drawer by default"
+msgstr "Το συρτάρι ανοιχτό από προεπιλογή"
+
+#: includes/class-settings.php:202
+msgid "The drawer starts expanded on every screen instead of collapsed."
+msgstr "Το συρτάρι ξεκινά ανοιχτό σε κάθε οθόνη αντί για κλειστό."
+
+#: includes/class-sources.php:22
+#: includes/class-sources.php:62
+msgid "Unknown"
+msgstr "Άγνωστη"
+
+#: includes/class-sources.php:56
+msgid "WordPress"
+msgstr "WordPress"
+
+#: includes/class-updater.php:78
+msgid "The update package could not be renamed."
+msgstr "Το πακέτο ενημέρωσης δεν ήταν δυνατό να μετονομαστεί."

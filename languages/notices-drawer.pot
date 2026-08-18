@@ -1,0 +1,173 @@
+# Copyright (C) 2026 George Vasiliades
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Notices Drawer 1.0.0\n"
+"Report-Msgid-Bugs-To: https://github.com/Poseidonas/notices-drawer/issues\n"
+"Last-Translator: George Vasiliades\n"
+"Language-Team: George Vasiliades\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-08-18T13:42:29+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: notices-drawer\n"
+
+#. Plugin Name of the plugin
+#: notices-drawer.php
+#: includes/class-settings.php:18
+msgid "Notices Drawer"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: notices-drawer.php
+msgid "https://github.com/Poseidonas/notices-drawer"
+msgstr ""
+
+#. Description of the plugin
+#: notices-drawer.php
+msgid "Collects admin notices into one collapsible drawer and names the plugin each notice came from. Error notices and WordPress notices stay in place. No JavaScript."
+msgstr ""
+
+#. Author of the plugin
+#: notices-drawer.php
+msgid "George Vasiliades"
+msgstr ""
+
+#. Author URI of the plugin
+#: notices-drawer.php
+msgid "https://github.com/Poseidonas"
+msgstr ""
+
+#. translators: 1: number of notices, 2: comma separated list of plugin names.
+#: includes/class-collector.php:134
+#, php-format
+msgid "%1$d notice from %2$s"
+msgid_plural "%1$d notices from %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-settings.php:19
+msgid "Notices"
+msgstr ""
+
+#: includes/class-settings.php:28
+msgid "Settings"
+msgstr ""
+
+#: includes/class-settings.php:101
+msgid "No source has printed a notice yet. Browse the dashboard once and come back."
+msgstr ""
+
+#: includes/class-settings.php:125
+msgid "Admin notices are gathered into one collapsible drawer at the top of every screen, with the name of the plugin that printed each of them. Nothing changes until collecting is switched on."
+msgstr ""
+
+#: includes/class-settings.php:137
+#, php-format
+msgid "Version %s"
+msgstr ""
+
+#: includes/class-settings.php:140
+#, php-format
+msgid "Registered site: %s"
+msgstr ""
+
+#: includes/class-settings.php:141
+msgid "This plugin reports its installation URL to the author for support and update purposes."
+msgstr ""
+
+#: includes/class-settings.php:143
+#, php-format
+msgid "Installed on: %s"
+msgstr ""
+
+#: includes/class-settings.php:146
+msgid "Documentation"
+msgstr ""
+
+#: includes/class-settings.php:153
+msgid "Collecting"
+msgstr ""
+
+#: includes/class-settings.php:154
+msgid "Always visible"
+msgstr ""
+
+#: includes/class-settings.php:155
+msgid "Never shown"
+msgstr ""
+
+#: includes/class-settings.php:156
+msgid "Drawer"
+msgstr ""
+
+#: includes/class-settings.php:165
+msgid "Collect notices into a drawer"
+msgstr ""
+
+#: includes/class-settings.php:166
+msgid "While this is off the plugin changes nothing at all, and notices appear exactly as WordPress prints them."
+msgstr ""
+
+#: includes/class-settings.php:171
+msgid "Keep error notices in place"
+msgstr ""
+
+#: includes/class-settings.php:172
+msgid "Notices marked as errors stay at the top of the screen instead of going into the drawer."
+msgstr ""
+
+#: includes/class-settings.php:177
+msgid "Keep notices from WordPress in place"
+msgstr ""
+
+#: includes/class-settings.php:178
+msgid "Update reminders, Site Health and anything else printed by WordPress itself stay at the top of the screen."
+msgstr ""
+
+#: includes/class-settings.php:183
+msgid "Sources to keep in place"
+msgstr ""
+
+#: includes/class-settings.php:184
+msgid "The list fills up with every plugin, theme or must-use plugin that has printed a notice on this site."
+msgstr ""
+
+#: includes/class-settings.php:189
+msgid "Sources to hide completely"
+msgstr ""
+
+#: includes/class-settings.php:190
+msgid "Notices from these sources are removed and do not appear in the drawer either. This hides every notice they print, including ones that matter, so use it only for sources you are sure about."
+msgstr ""
+
+#: includes/class-settings.php:195
+msgid "Name the source of each notice"
+msgstr ""
+
+#: includes/class-settings.php:196
+msgid "Prints the plugin or theme name above each notice inside the drawer."
+msgstr ""
+
+#: includes/class-settings.php:201
+msgid "Open the drawer by default"
+msgstr ""
+
+#: includes/class-settings.php:202
+msgid "The drawer starts expanded on every screen instead of collapsed."
+msgstr ""
+
+#: includes/class-sources.php:22
+#: includes/class-sources.php:62
+msgid "Unknown"
+msgstr ""
+
+#: includes/class-sources.php:56
+msgid "WordPress"
+msgstr ""
+
+#: includes/class-updater.php:78
+msgid "The update package could not be renamed."
+msgstr ""
